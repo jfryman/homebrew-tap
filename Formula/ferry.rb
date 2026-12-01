@@ -3,8 +3,8 @@ class Ferry < Formula
 
   desc "Atlantis-style plan/apply/drift executor for Ansible"
   homepage "https://github.com/jfryman/ferry"
-  url "https://github.com/jfryman/ferry/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "a29c5fd4cb82c4dee3c03cd3525b8422df2d857deb8a8bea4e5a6a2c78f13846"
+  url "https://github.com/jfryman/ferry/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "71dd33c8cdc46bbc15a0040a0b9474f49bbfab0a1a254c97d8a6aee59c352e81"
   license "MIT"
   head "https://github.com/jfryman/ferry.git", branch: "main"
 
